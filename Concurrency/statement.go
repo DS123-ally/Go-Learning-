@@ -9,7 +9,7 @@ func task1(ch chan string){
 }
 
 func task2(ch chan string){
-	time.Sleep(4 * time.Second)
+	time.Sleep(2 * time.Second)
 	ch <- "Task 2 Completed "
 }
 
